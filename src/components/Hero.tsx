@@ -79,7 +79,7 @@ export const Hero: React.FC = () => {
 
             <Magnetic>
               <motion.a
-                href="https://drive.google.com/uc?export=download&id=192nzbgWEldpWsJJqGK4xwwwFvqpGfsR6"
+                href="https://drive.google.com/uc?export=download&id=1mPg-Ytjdl4ZqJzWcBYOLmp__wwqxcGuu"
                 target="_blank"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, x: 20 }}

@@ -1,15 +1,19 @@
 {
   "basics": {
     "name": "Rutuja Gavhane",
-    "label": "Visual Storyteller & Graphic Designer | UI/UX & Web Design",
+    "label": "Visual Storyteller & Graphic Designer | UI/UX & Web Design | SAP CPI Developer",
     "email": "rutujagavhane8@gmail.com",
-    "phone": "91 8080124193",
-    "location": "Nanded, Maharashtra, India",
-    "summary": "I have fallen in love with the world of creativity, where ideas turn into purposeful and meaningful designs. What started as a childhood interest has grown into a focused journey in visual and UI/UX design. I am always eager to learn and explore new tools and techniques that enhance my creative thinking and execution. I enjoy working with form, scale, contrast, color, typography, visual hierarchy, and space to craft balanced and engaging designs. I have a strong understanding of color schemes, layouts, content presentation, and imagery selection, enabling me to create visuals that capture attention, communicate effectively, and leave a lasting impression.",
+    "phone": "+91 8080124193",
+    "location": "Bengaluru, Karnataka, India",
+    "summary": "My professional journey combines a passion for technology, enterprise integration, and creative design. I have developed practical knowledge of SAP Cloud Integration (CPI) through continuous learning and hands-on practice, covering iFlow development, adapters, message mapping, data transformation, error handling, monitoring, and basic Groovy scripting. I am also familiar with SAP Integration Suite, SAP BTP, and Postman API testing. Alongside my technical skills, I have a strong foundation in UI/UX and graphic design, including visual hierarchy, typography, color theory, layouts, and user-centered design. My creative and technical skills help me approach challenges with structured thinking and problem-solving abilities.",
     "links": [
       {
         "label": "LinkedIn",
         "url": "https://www.linkedin.com/in/rutuja-gavhane-80b5a92a4"
+      },
+      {
+        "label": "Portfolio",
+        "url": "https://portfolio-eight-hazel-630dxdgbg6.vercel.app"
       },
       {
         "label": "Behance",
@@ -20,45 +24,57 @@
   "experience": [
     {
       "company": "Social Sage",
-      "role": "Social Media Admin and Graphics Designer",
+      "role": "Social Media and Admin Designer",
       "location": "Melbourne, Australia",
       "dates": "09/2025 - 12/2026",
       "bullets": [
-        "Created graphical content for multiple brands across food, lifestyle, and other domains.",
-        "Managed social media copies and captions aligned with brand tone and campaigns.",
-        "Coordinated influencer outreach by sending DMs and inviting them for on-site visits and collaborations.",
-        "Handled Facebook page management, including posts, updates, and basic admin tasks.",
-        "Gained hands-on experience in end-to-end social media management and brand communication."
+        "Managed social media operations and creative execution across multiple brand accounts, coordinating with clients and internal teams.",
+        "Translated brand voice and strategic goals into content plans, visual strategies, and storytelling frameworks.",
+        "Managed end-to-end creative workflows, including briefs, concepts, feedback, revisions, and timely delivery.",
+        "Built client relationships by communicating creative concepts and transforming feedback into effective design solutions.",
+        "Managed social media accounts and creative direction while maintaining brand consistency."
       ],
-      "metrics": ["International Job", "Influencer Outreach", "Brand Communication"]
+      "metrics": [
+        "Multiple Brand Accounts",
+        "Creative Direction",
+        "Brand Communication"
+      ]
     },
     {
       "company": "Quarterpillars Media LLP",
       "role": "Junior Graphic Designer",
-      "location": "Pune, Maharashtra",
+      "location": "Pune, Maharashtra, India",
       "dates": "06/2025 - 09/2025",
       "bullets": [
-        "Designed engaging social media creatives including reels, story posts, carousel designs, static posts, and Facebook cover creatives.",
-        "Created visual content based on client requirements while maintaining brand consistency and design quality.",
-        "Collaborated with senior designers and executed assigned tasks with attention to detail and accuracy.",
-        "Managed multiple design requests simultaneously and consistently met tight deadlines.",
-        "Quickly adapted designs based on feedback to meet deadlines."
+        "Managed creative design for 5–6 brands simultaneously.",
+        "Designed reels, stories, carousels, and social media creatives.",
+        "Translated creative briefs into engaging, on-brand visual content.",
+        "Managed feedback, revisions, and multiple deadlines efficiently.",
+        "Collaborated with design and marketing teams on creative execution."
       ],
-      "metrics": ["Social Media Creatives", "Brand Consistency", "Tight Deadlines"]
+      "metrics": [
+        "5–6 Brands",
+        "Social Media Creatives",
+        "Brand Consistency"
+      ]
     },
     {
-      "company": "HummingBird Web Solutions",
-      "role": "Graphic Designer Consultant",
-      "location": "Pune, Maharashtra",
+      "company": "HummingBird Web Solutions Pvt. Ltd.",
+      "role": "Graphics Designer Consultant Intern",
+      "location": "Pune, Maharashtra, India",
       "dates": "02/2025 - 06/2025",
       "bullets": [
-        "Executed design tasks as per senior guidance and project requirements.",
-        "Created presets and image overlays using Adobe Photoshop and Lightroom.",
-        "Designed visual content using Canva while maintaining consistency and quality.",
-        "Delivered assigned work within timelines with a strong focus on accuracy.",
-        "Incorporated feedback effectively to refine and improve designs."
+        "Worked as a Graphics Designer Consultant across diverse digital and creative projects.",
+        "Created social media, web, and marketing creatives aligned with brand goals.",
+        "Collaborated with senior designers to execute and refine creative concepts.",
+        "Managed design iterations, feedback, and deliverables within tight deadlines.",
+        "Used Adobe Photoshop, Lightroom, and Canva for creative production and workflow optimization."
       ],
-      "metrics": ["Consultant", "Photoshop & Lightroom", "Canva Expert"]
+      "metrics": [
+        "Photoshop & Lightroom",
+        "Canva",
+        "Creative Production"
+      ]
     }
   ],
   "projects": [
@@ -67,7 +83,7 @@
       "url": "https://www.behance.net/gallery/206754661/My-Portfolio-Design",
       "category": "UI/UX Design",
       "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=1200&h=800",
-      "description": "A comprehensive showcase of my design journey, featuring a blend of editorial aesthetics and technical precision.",
+      "description": "A showcase of design work, combining editorial aesthetics with thoughtful visual presentation.",
       "useCase": "Personal branding and portfolio showcase for design professionals.",
       "logo": "Layout"
     },
@@ -76,7 +92,7 @@
       "url": "https://www.behance.net/gallery/245324631/AI-Generated-Video-Tutorial-Motion-Graphic",
       "category": "Motion Graphics",
       "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=1200&h=800",
-      "description": "Exploring the intersection of AI and motion design to create educational content.",
+      "description": "An exploration of AI-assisted video creation and motion design for educational content.",
       "useCase": "Educational content for creators looking to leverage AI in video production.",
       "logo": "Monitor"
     },
@@ -85,7 +101,7 @@
       "url": "https://www.behance.net/gallery/245318801/Shoes-Promo-Motion-Graphic",
       "category": "Motion Graphics",
       "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=1200&h=800",
-      "description": "Dynamic product showcase using advanced motion techniques to highlight features and style.",
+      "description": "A product-focused motion graphic created to highlight footwear style and features.",
       "useCase": "E-commerce marketing and social media advertising for footwear brands.",
       "logo": "Zap"
     },
@@ -94,8 +110,8 @@
       "url": "https://www.behance.net/gallery/219120351/MBS-App-Design",
       "category": "UI/UX Design",
       "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=1200&h=800",
-      "description": "A sleek, modern mobile application focused on user-centric banking and financial management.",
-      "useCase": "Fintech solution for seamless digital banking and expense tracking.",
+      "description": "A mobile application design concept focused on user-centered banking and financial management.",
+      "useCase": "Fintech solution concept for digital banking and expense tracking.",
       "logo": "Smartphone"
     },
     {
@@ -103,8 +119,8 @@
       "url": "https://www.behance.net/gallery/216689129/UIUX-Case-Study-Podcast-App-Design",
       "category": "UI/UX Design",
       "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&q=80&w=1200&h=800",
-      "description": "A deep dive into audio experience design, focusing on accessibility and seamless navigation.",
-      "useCase": "Audio streaming platform optimized for content discovery and accessibility.",
+      "description": "A UI/UX case study focused on audio experience, content discovery, and intuitive navigation.",
+      "useCase": "Audio streaming platform concept optimized for content discovery and accessibility.",
       "logo": "Mic"
     },
     {
@@ -112,8 +128,8 @@
       "url": "https://www.behance.net/gallery/206838467/Smart-Home-App-Design",
       "category": "UI/UX Design",
       "image": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&q=80&w=1200&h=800",
-      "description": "Intuitive control systems for the modern home, balancing complexity with ease of use.",
-      "useCase": "IoT control interface for managing smart home devices efficiently.",
+      "description": "An intuitive smart-home interface concept balancing functionality and ease of use.",
+      "useCase": "IoT interface concept for managing smart-home devices.",
       "logo": "Home"
     }
   ],
@@ -121,88 +137,150 @@
     {
       "step": "01",
       "title": "Discovery & Research",
-      "description": "Deep diving into project goals, user needs, and market trends to build a solid foundation."
+      "description": "Understanding project goals, user needs, and context to establish a clear foundation."
     },
     {
       "step": "02",
       "title": "Strategy & Planning",
-      "description": "Defining the roadmap through user personas, user flows, and clear information architecture."
+      "description": "Defining the approach through user flows, content structure, and information architecture."
     },
     {
       "step": "03",
       "title": "Wireframing",
-      "description": "Mapping out the skeleton of the experience to focus on usability and core functionality."
+      "description": "Mapping the structure and core functionality before moving into visual design."
     },
     {
       "step": "04",
       "title": "Visual Design",
-      "description": "Bringing the brand to life with high-fidelity UI, typography, and a cohesive color palette."
+      "description": "Applying typography, layout, imagery, and color to create a cohesive visual experience."
     },
     {
       "step": "05",
       "title": "Motion & Interaction",
-      "description": "Adding the 'soul' to the design with purposeful animations and seamless transitions."
+      "description": "Using purposeful animation and transitions to support the overall experience."
     },
     {
       "step": "06",
       "title": "Testing & Iteration",
-      "description": "Refining the experience through feedback and usability testing to ensure perfection."
+      "description": "Refining designs through feedback and iteration to improve clarity and usability."
     }
   ],
   "skills": [
     {
       "category": "Design Tools",
-      "items": ["Canva", "Figma", "Adobe XD", "Adobe Illustrator", "Adobe Photoshop", "Adobe Lightroom", "Adobe After Effects", "Framer", "Inshot", "VN"]
+      "items": [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Adobe Lightroom",
+        "Adobe XD",
+        "Adobe Creative Suite",
+        "Canva",
+        "Framer",
+        "InShot",
+        "VN"
+      ]
     },
     {
-      "category": "AI Tools",
-      "items": ["ChatGPT", "Copilot", "Gemini", "Grok", "Veo3", "RunwayML", "Kling", "Pixverse", "ElevenLabs", "Sora"]
+      "category": "AI & Creative Tools",
+      "items": [
+        "ChatGPT",
+        "Copilot",
+        "Gemini",
+        "Grok",
+        "Veo 3",
+        "RunwayML",
+        "Kling",
+        "PixVerse",
+        "ElevenLabs",
+        "Sora"
+      ]
     },
     {
-      "category": "Expertise",
-      "items": ["UX/UI Design", "UX Research", "Graphic Design", "Web design", "Video Editing", "Motion Graphics", "3D", "Animation", "Typography", "Infographics", "User Research", "Design Thinking"]
+      "category": "SAP & Integration",
+      "items": [
+        "SAP CPI",
+        "SAP Integration Suite",
+        "SAP BTP",
+        "SAP S/4HANA",
+        "iFlow Development",
+        "Message Mapping",
+        "Adapters: REST, SOAP, HTTP, OData, SFTP",
+        "Basic Groovy Scripting",
+        "Postman API Testing",
+        "JSON",
+        "XML",
+        "CSV",
+        "Value Mapping",
+        "Exception Handling",
+        "Message Monitoring"
+      ]
+    },
+    {
+      "category": "Design Expertise",
+      "items": [
+        "UI/UX Design",
+        "UX Research",
+        "Graphic Design",
+        "Web Design",
+        "Video Editing",
+        "Motion Graphics",
+        "3D",
+        "Animation",
+        "Typography",
+        "Infographics",
+        "User Research",
+        "Design Thinking"
+      ]
     },
     {
       "category": "Other",
-      "items": ["HTML", "CSS", "Team Leading"]
+      "items": [
+        "HTML",
+        "CSS",
+        "Team Leading"
+      ]
     }
+  ],
+  "sapCpiKnowledge": [
+    "Hands-on practice developing basic end-to-end SAP Cloud Integration (CPI) iFlows.",
+    "Understanding of Content Modifier, Router, Filter, Splitter, Gather, Multicast, and Request Reply.",
+    "Familiarity with REST, SOAP, HTTP, OData, and SFTP adapters for basic integration scenarios.",
+    "Experience working with JSON, XML, and CSV payload formats.",
+    "Understanding of Message Mapping, standard mapping functions, XPath expressions, and basic data transformation.",
+    "Familiarity with Exception Subprocess and troubleshooting integration failures.",
+    "Hands-on Postman API testing, including request payloads, headers, authentication, and responses.",
+    "Knowledge of CPI message monitoring, message tracking, log analysis, and identifying integration errors.",
+    "Basic Groovy scripting for payload manipulation and handling message headers and properties.",
+    "Familiarity with SAP BTP Integration Suite, security materials, credentials, externalized parameters, and Value Mapping.",
+    "Understanding of integration testing, connectivity checks, and deployment of integration artifacts."
   ],
   "education": [
     {
       "institution": "ASM's Institute of Business Management and Research",
-      "degree": "Masters of Computer Application",
+      "degree": "Master of Computer Application",
       "field": "Computer Application",
       "dates": "11/2022 - 06/2024",
-      "location": "Pune, Maharashtra"
+      "location": "Pune, Maharashtra, India"
     },
     {
       "institution": "MGM's College of CS & IT",
-      "degree": "Bachelors of Computer Science",
+      "degree": "Bachelor of Computer Science",
       "field": "Computer Science",
       "dates": "04/2019 - 08/2022",
-      "location": "Nanded, Maharashtra"
+      "location": "Nanded, Maharashtra, India"
     }
   ],
   "certifications": [
     "UX/UI Design Certificate, TestDome",
-    "Figma and other Certifications, CareerNinja"
-  ],
-  "achievements": [
-    {
-      "title": "Visual Storyteller",
-      "context": "Crafting balanced and engaging designs with a strong focus on visual hierarchy."
-    },
-    {
-      "title": "Creative Execution",
-      "context": "Eager to learn and explore new tools and techniques that enhance creative thinking."
-    },
-    {
-      "title": "Content Presentation",
-      "context": "Strong understanding of color schemes, layouts, and content presentation."
-    }
+    "Figma and other Certifications, Udemy and CareerNinja",
+    "SAP CPI for Beginners with Hands-on, Udemy",
+    "SAP CPI Cloud Integration Expert Training, Udemy",
+    "SAP Certified - Joule Studio Developer",
+    "Product Management & Business Analysis with SAP, Proov"
   ],
   "passions": [
-    "Innovative Technology: Passionate about leveraging technology to solve real-world problems.",
+    "Innovative Technology: Passionate about leveraging technology to solve real-world problems and drive business growth.",
     "Painting and Sketching: Enjoy painting and sketching to enhance creativity and visual expression."
   ],
   "languages": [

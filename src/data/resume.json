@@ -19,6 +19,20 @@
   },
   "experience": [
     {
+      "company": "Social Sage",
+      "role": "Social Media Admin and Graphics Designer",
+      "location": "Melbourne, Australia",
+      "dates": "09/2025 - 12/2026",
+      "bullets": [
+        "Created graphical content for multiple brands across food, lifestyle, and other domains.",
+        "Managed social media copies and captions aligned with brand tone and campaigns.",
+        "Coordinated influencer outreach by sending DMs and inviting them for on-site visits and collaborations.",
+        "Handled Facebook page management, including posts, updates, and basic admin tasks.",
+        "Gained hands-on experience in end-to-end social media management and brand communication."
+      ],
+      "metrics": ["International Job", "Influencer Outreach", "Brand Communication"]
+    },
+    {
       "company": "Quarterpillars Media LLP",
       "role": "Junior Graphic Designer",
       "location": "Pune, Maharashtra",
@@ -34,7 +48,7 @@
     },
     {
       "company": "HummingBird Web Solutions",
-      "role": "Graphic Designer Consultant Intern",
+      "role": "Graphic Designer Consultant",
       "location": "Pune, Maharashtra",
       "dates": "02/2025 - 06/2025",
       "bullets": [
@@ -44,21 +58,7 @@
         "Delivered assigned work within timelines with a strong focus on accuracy.",
         "Incorporated feedback effectively to refine and improve designs."
       ],
-      "metrics": ["Consultant Intern", "Photoshop & Lightroom", "Canva Expert"]
-    },
-    {
-      "company": "Social Sage",
-      "role": "Social Media and Graphics Designer Intern",
-      "location": "Melbourne, Australia",
-      "dates": "09/2024 - 11/2024",
-      "bullets": [
-        "Created graphical content for multiple brands across food, lifestyle, and other domains.",
-        "Managed social media copies and captions aligned with brand tone and campaigns.",
-        "Coordinated influencer outreach by sending DMs and inviting them for on-site visits and collaborations.",
-        "Handled Facebook page management, including posts, updates, and basic admin tasks.",
-        "Gained hands-on experience in end-to-end social media management and brand communication."
-      ],
-      "metrics": ["International Internship", "Influencer Outreach", "Brand Communication"]
+      "metrics": ["Consultant", "Photoshop & Lightroom", "Canva Expert"]
     }
   ],
   "projects": [
